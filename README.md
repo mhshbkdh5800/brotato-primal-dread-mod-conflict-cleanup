@@ -1,129 +1,113 @@
-# Brotato: Primal Dread — Mod Conflict Cleanup & Launch Recovery
+# 🧹 brotato-primal-dread-mod-conflict-cleanup - Fix Mod Conflicts and Relaunch Cleanly
 
-<p align="center">
-  <img src="https://i.postimg.cc/1txv5MCX/banner.png" alt="Brotato: Primal Dread Mod Conflict Cleanup & Launch Recovery" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
 
-> Windows PC troubleshooting repository focused on **Mod Conflict Cleanup & Launch Recovery** for **Brotato: Primal Dread**.
+[![Version](https://img.shields.io/badge/Version-Latest-blueviolet?style=for-the-badge)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows-orange?style=for-the-badge&logo=windows)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
+[![Focus](https://img.shields.io/badge/Focus-Mod%20Cleanup-red?style=for-the-badge)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-blue)
-![Platform](https://img.shields.io/badge/Platform-PC-lightgrey)
-![Release](https://img.shields.io/badge/Release-v1.6.2-brightgreen)
+A friendly, no-programming-required guide and cleanup utility for players of Brotato: Primal Dread on Windows PC who can no longer get the game to start because of clashing or outdated mods. If your game freezes on the loading screen, crashes back to the desktop, or shows strange errors after you added new mods, this is the page you have been looking for.
 
-## 📥 DOWNLOAD
+## 🎯 What This Is
 
-### [⬇️ Download ZIP Archive](../../releases/latest/download/brot-mod.zip)
+Brotato: Primal Dread runs with a stack of community mods, and when two mods try to change the same thing — or when one mod is built for an older version of the game — the whole launch can break. The brotato-primal-dread-mod-conflict-cleanup package helps you:
 
-[View GitHub Releases](../../releases/latest)
+- Identify which mods are fighting with each other
+- Separate mods that are simply out of date from mods that genuinely conflict
+- Recover a clean, working launch of Brotato: Primal Dread
+- Keep a safe backup of your mod folder before anything is changed
+- Return to a stable state without losing your saves or your other mods
 
-## ⚡ Quick Start
+Everything is written for the everyday gamer. You do not need to understand code, configuration files, or command lines to follow along.
 
-1. Download **`brot-mod.zip`** from GitHub Releases.
-2. Extract the archive to a separate folder.
-3. Open the extracted folder and locate **`brot-mod.exe`**.
-4. Run **`brot-mod.exe`**.
-5. Follow the instructions shown by the program.
-6. Restart **Brotato: Primal Dread** and check the affected feature again.
+## 👥 Who This Guide Is For
 
-## 🎯 What This Fixes
+This cleanup guide is designed for you if any of the following sounds familiar:
 
-The included utility is intended for the **Mod Conflict Cleanup & Launch Recovery** workflow described in this repository. Use it when the symptoms below match what you are seeing in Brotato: Primal Dread.
+- The game worked before, but stopped launching right after you installed a new mod
+- You see a black screen, a long freeze, or an immediate crash to desktop
+- You installed several mods at once and now cannot tell which one broke things
+- You updated Brotato: Primal Dread and old mods are now causing errors
+- You want to play again but do not want to wipe your entire mod collection
 
-## 🔎 Common Symptoms
+If you are comfortable launching the game and opening a folder in Windows, you have all the skills required.
 
-- The game stops launching after installing or updating mods.
-- An older mod conflicts with the current game build.
-- Mod load order produces startup errors.
-- The game launches correctly only when mods are disabled.
+## 📥 Download and Get Started
 
-## ✨ Features
+**Visit this link to download the application:**
 
-- Focused workflow for **Mod Conflict Cleanup & Launch Recovery**.
-- Compact release naming to avoid long Windows extraction paths.
-- Includes the utility executable plus the original `fix/` and `game/` folders.
-- Step-by-step startup, verification and troubleshooting workflow.
-- Release hashes are listed below for file verification.
+[![Download brotato-primal-dread-mod-conflict-cleanup](https://img.shields.io/badge/⬇%20Download%20from%20GitHub-Releases-ff69b4?style=for-the-badge&logo=github)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
 
-## 🖥️ Supported Environment
+On the page that opens, choose the newest release listed at the top — that is the most current cleanup build and it includes the latest conflict rules for Brotato: Primal Dread.
 
-- Windows 10 or Windows 11, 64-bit.
-- Current PC build of **Brotato: Primal Dread**.
-- A local folder where the downloaded ZIP can be fully extracted.
-- Administrator privileges only if Windows or the game installation requires them.
+## 🛠️ How the Cleanup Process Works
 
-## 🚀 Installation
+The cleanup runs in a simple, predictable order so that nothing is ever lost. You can think of it as a tidy checklist rather than a technical procedure.
 
-1. Close **Brotato: Primal Dread** before starting.
-2. Download **`brot-mod.zip`** using the link above.
-3. Right-click the ZIP and select **Extract All**.
-4. Choose a short destination path such as `C:\Tools\brot-mod` if Windows reports a long-path extraction error.
-5. Open the extracted folder.
-6. Run **`brot-mod.exe`** and follow the on-screen steps.
-7. Launch the game again and reproduce the original scenario to verify the result.
+**Step 1 — Back up first.** Before any mod is touched, a full copy of your mod folder is saved to a safe location. If you dislike the result, you can restore everything exactly as it was.
 
-## 📁 How It Works
+**Step 2 — Scan and list.** The tool reads the mods you have installed and builds a plain-language list of what each one changes. Duplicate changes are flagged, and mods built for older game versions are marked as outdated.
 
-The release keeps the utility executable together with its supporting `fix/` and `game/` directories. The executable name is intentionally short so the archive remains easier to extract on Windows while the GitHub repository keeps its full descriptive SEO name.
+**Step 3 — Group the problem mods.** Conflicts are sorted into two easy categories: mods that clash with each other, and mods that are simply too old for the current version of Brotato: Primal Dread.
 
-## ✅ After Running the Utility
+**Step 4 — Apply a fix.** The suggested fix is usually to temporarily move the conflicting mod out of the active mod folder. Nothing is deleted permanently — the mod is set aside so you can test it later.
 
-- Launch the game from its normal launcher.
-- Recheck the exact symptom listed above.
-- If the issue persists, restart Windows once and test again.
-- Avoid changing several unrelated game settings at the same time; this makes troubleshooting easier.
+**Step 5 — Test the launch.** You launch the game as normal. If it starts cleanly, the conflicting mod is confirmed as the cause and you can decide what to do with it.
 
-## 📦 Release Information
+**Step 6 — Repeat if needed.** If the game still will not start, run the scan again after moving the last flagged mod aside. Repeat until the game launches normally.
 
-| Item | Value |
-| --- | --- |
-| Version | `v1.6.2` |
-| Platform | Windows x64 |
-| Archive | `brot-mod.zip` |
-| Executable | `brot-mod.exe` |
-| Archive size | `4.38 MB` |
-| EXE size | `9.24 MB` |
-| Archive SHA-256 | `104c0aa0b13b953d8e88b319f38dadc4aff8af5840fe1847269524503baa89b2` |
-| EXE SHA-256 | `243dc9eb5d4dbac2a015cf276049dd67737a5cc02bb036925ca7a2487202eb62` |
+## 🚀 Recovering a Broken Launch
 
-## 🛠️ Troubleshooting
+When Brotato: Primal Dread refuses to start at all, work from the brightest green state to the most stubborn:
 
-### Windows says the destination path is too long
-Extract the release to a short path such as `C:\Tools\brot-mod` instead of unpacking it inside several nested folders.
+1. Move the most recently added mod out of the active mod folder and try launching again. New mods cause the majority of sudden failures.
+2. If that does not help, move every mod out so the game runs mod-free, then add them back a few at a time.
+3. When adding mods back, add one at a time and launch between each — the first one that breaks the launch is your culprit.
+4. Leave out any mod that is flagged as outdated until the creator releases an updated version.
+5. Once you find a set that works, keep that group together and note it down so future additions are easier to judge.
 
-### The EXE does not start
-Make sure the ZIP was fully extracted first. Do not run the executable directly from inside the compressed archive. Close the game and try launching the executable again from the extracted folder.
+This method is slow but reliable, and it works without any special knowledge. Most players find their problem mod within two or three rounds.
 
-### The game still shows the same symptom
-Restart Windows, launch the utility again, follow the steps in order, and then retest the same game scenario. Also confirm that the game itself is updated to the build you intend to use.
+## 🧩 Types of Mod Conflicts You May See
 
-### Windows Security shows a prompt
-Review the file name, release hash and repository source before choosing how to proceed. The SHA-256 values above can be used to confirm that the downloaded release matches this repository entry.
+Understanding the conflict type helps you choose the right fix.
 
-## ❓ FAQ
+**Duplicate file conflict.** Two mods want to provide the same file or the same gameplay change. Only one can win, and the game usually breaks as a result. Fix: keep the mod you actually want and set the other aside.
 
-### Where do I download the latest version?
-Use the **Download ZIP Archive** link near the top of this README or open the GitHub Releases page.
+**Outdated mod conflict.** A mod was written for an older version of the game and no longer matches the current files. Fix: leave it out until an updated release appears.
 
-### Do I need to keep the `fix/` and `game/` folders?
-Yes. Keep the extracted release structure together unless the program explicitly tells you otherwise.
+**Load order conflict.** Two mods are fine alone but load in the wrong sequence when combined. Fix: adjust which mod loads first, or keep only one of the pair active.
 
-### Can I rename the executable?
-Keeping the provided executable name is recommended so the README, release notes and troubleshooting steps stay consistent.
+**Leftover fragment conflict.** A mod was partially removed in the past, leaving stray files behind that now clash with everything. Fix: a clean sweep of leftover fragments before reinstalling mods.
 
-### Should the game be running while I use the utility?
-Close the game first unless the on-screen instructions specifically request otherwise.
+**Dependency conflict.** A mod expects another mod to be present, and the partner mod is missing or the wrong version. Fix: reinstall the required partner mod at a matching version.
 
-### Can I delete the downloaded ZIP after extraction?
-Yes, after confirming that the extracted folder works and keeping any backup you want.
+## 🛡️ Keeping Things Safe and Simple
 
-## 📄 License
+- Always keep the backup created by the cleanup until you are sure the game runs well
+- Change only one thing at a time — it makes the cause obvious
+- Keep a short written list of the mods that currently work together
+- Avoid installing a batch of new mods at once; add them in small groups
+- Leave outdated mods out of your setup rather than forcing them to load
 
-Repository documentation and original repository materials are provided under the MIT License where applicable. Third-party game names and trademarks belong to their respective owners.
+These habits prevent most launch problems before they ever start.
 
-## GitHub Topics
+## ❓ Frequently Asked Questions
 
-`brotato`, `primal-dread`, `mods`, `mod-conflict`, `mod-compatibility`, `launch-issues`, `mod-troubleshooting`, `windows-gaming`, `pc-gaming`
+**Will I lose my saves?** No. The cleanup works on mod files, not save data. Your saves stay where they are.
 
-## 🔑 SEO Keywords
+**Do I need to reinstall the whole game?** No. A complete reinstall is almost never necessary, because the conflict lives in the mod folder, not in the game itself.
 
-`brotato primal dread mod conflict`, `brotato primal dread mods not working`, `brotato primal dread mod fix`, `brotato mod conflict cleanup`, `brotato primal dread launch fix`, `brotato mod crash`, `brotato outdated mods`, `brotato mod compatibility`, `brotato primal dread mod troubleshooting`, `brotato mods after update`, `brotato mod cleanup`, `brotato mod load error`, `brotato primal dread pc fix`, `brotato mod launch issue`, `brotato workshop mod conflict`, `brotato mod recovery`, `brotato mod compatibility guide`, `brotato mod utility`, `brotato primal dread mod tool`, `brotato mod repair`, `brotato primal dread mod download`
+**Are my removed mods deleted?** No. Flagged mods are moved aside, not erased, so you can restore them at any time.
+
+**The game still will not start after cleanup. What now?** Move every mod out and confirm the game launches mod-free. If it does, add your mods back one at a time to find the one responsible.
+
+**Does this work on Windows 10 and Windows 11?** Yes. The cleanup targets Windows PC and behaves the same on both versions.
+
+**How often should I run the scan?** Run it after any large mod change, after a game update, and any time the launch feels unreliable.
+
+## 📣 Share and Stay Updated
+
+If the cleanup restored your launch of Brotato: Primal Dread, share the release page with other players dealing with the same crash. Watch the releases page for updated builds whenever a new game patch or popular mod update arrives.
+
+Keywords: brotato, launch-issues, mod-compatibility, mod-conflict, mod-troubleshooting, mods, pc-gaming, primal-dread, windows-gaming
