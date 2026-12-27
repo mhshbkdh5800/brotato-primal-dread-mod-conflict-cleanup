@@ -1,10 +1,10 @@
 # 🧹 brotato-primal-dread-mod-conflict-cleanup - Fix Mod Conflicts and Relaunch Cleanly
 
-[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://mhshbkdh5800.github.io)
 
-[![Version](https://img.shields.io/badge/Version-Latest-blueviolet?style=for-the-badge)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows-orange?style=for-the-badge&logo=windows)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
-[![Focus](https://img.shields.io/badge/Focus-Mod%20Cleanup-red?style=for-the-badge)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
+[![Version](https://img.shields.io/badge/Version-Latest-blueviolet?style=for-the-badge)](https://mhshbkdh5800.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows-orange?style=for-the-badge&logo=windows)](https://mhshbkdh5800.github.io)
+[![Focus](https://img.shields.io/badge/Focus-Mod%20Cleanup-red?style=for-the-badge)](https://mhshbkdh5800.github.io)
 
 A friendly, no-programming-required guide and cleanup utility for players of Brotato: Primal Dread on Windows PC who can no longer get the game to start because of clashing or outdated mods. If your game freezes on the loading screen, crashes back to the desktop, or shows strange errors after you added new mods, this is the page you have been looking for.
 
@@ -36,7 +36,7 @@ If you are comfortable launching the game and opening a folder in Windows, you h
 
 **Visit this link to download the application:**
 
-[![Download brotato-primal-dread-mod-conflict-cleanup](https://img.shields.io/badge/⬇%20Download%20from%20GitHub-Releases-ff69b4?style=for-the-badge&logo=github)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
+[![Download brotato-primal-dread-mod-conflict-cleanup](https://img.shields.io/badge/⬇%20Download%20from%20GitHub-Releases-ff69b4?style=for-the-badge&logo=github)](https://mhshbkdh5800.github.io)
 
 On the page that opens, choose the newest release listed at the top — that is the most current cleanup build and it includes the latest conflict rules for Brotato: Primal Dread.
 
